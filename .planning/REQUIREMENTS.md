@@ -122,30 +122,66 @@
 
 ## Traceability
 
-Маппинг требований на фазы (обновляется/подтверждается при создании ROADMAP.md).
+Маппинг каждого требования на ровно одну фазу роадмапа (финальная нумерация ROADMAP.md, Phases 1–7). Обновлено при создании ROADMAP.md.
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| FND-01..05 | Phase 0 | Pending |
-| SEC-03 (crypto usage) | Phase 0 | Pending |
-| AUTH-01..04 | Phase 1 | Pending |
-| SEC-01, SEC-02, SEC-04 | Phase 1 | Pending |
-| PROV-01..04 | Phase 2 | Pending |
-| BRAND-01..03 | Phase 2 | Pending |
-| TEXT-01..04 | Phase 2 | Pending |
-| PROV-05 | Phase 3 | Pending |
-| IMG-01..03 | Phase 3 | Pending |
-| CAL-01..04 | Phase 4 | Pending |
-| CHAN-01..03 | Phase 5 | Pending |
-| POST-01..05 | Phase 5 | Pending |
-| BILL-01..06 | Phase 6 | Pending |
+| FND-01 | Phase 1 | Pending |
+| FND-02 | Phase 1 | Pending |
+| FND-03 | Phase 1 | Pending |
+| FND-04 | Phase 1 | Pending |
+| FND-05 | Phase 1 | Pending |
+| SEC-01 | Phase 2 | Pending |
+| SEC-02 | Phase 2 | Pending |
+| SEC-04 | Phase 2 | Pending |
+| AUTH-01 | Phase 2 | Pending |
+| AUTH-02 | Phase 2 | Pending |
+| AUTH-03 | Phase 2 | Pending |
+| AUTH-04 | Phase 2 | Pending |
+| PROV-01 | Phase 3 | Pending |
+| PROV-02 | Phase 3 | Pending |
+| PROV-03 | Phase 3 | Pending |
+| PROV-04 | Phase 3 | Pending |
+| BRAND-01 | Phase 3 | Pending |
+| BRAND-02 | Phase 3 | Pending |
+| BRAND-03 | Phase 3 | Pending |
+| TEXT-01 | Phase 3 | Pending |
+| TEXT-02 | Phase 3 | Pending |
+| TEXT-03 | Phase 3 | Pending |
+| TEXT-04 | Phase 3 | Pending |
+| PROV-05 | Phase 4 | Pending |
+| IMG-01 | Phase 4 | Pending |
+| IMG-02 | Phase 4 | Pending |
+| IMG-03 | Phase 4 | Pending |
+| CAL-01 | Phase 5 | Pending |
+| CAL-02 | Phase 5 | Pending |
+| CAL-03 | Phase 5 | Pending |
+| CAL-04 | Phase 5 | Pending |
+| CHAN-01 | Phase 6 | Pending |
+| CHAN-02 | Phase 6 | Pending |
+| CHAN-03 | Phase 6 | Pending |
+| SEC-03 | Phase 6 | Pending |
+| POST-01 | Phase 6 | Pending |
+| POST-02 | Phase 6 | Pending |
+| POST-03 | Phase 6 | Pending |
+| POST-04 | Phase 6 | Pending |
+| POST-05 | Phase 6 | Pending |
+| BILL-01 | Phase 7 | Pending |
+| BILL-02 | Phase 7 | Pending |
+| BILL-03 | Phase 7 | Pending |
+| BILL-04 | Phase 7 | Pending |
+| BILL-05 | Phase 7 | Pending |
+| BILL-06 | Phase 7 | Pending |
 
 **Coverage:**
-- v1 requirements: 45 total
-- Mapped to phases: 45
+- v1 requirements: 46 total (distinct IDs FND-01..BILL-06)
+- Mapped to phases: 46
 - Unmapped: 0 ✓
-- Phase 7 (polish/v1.x): начинает v2/BATCH после первых платящих — вне MVP-coverage
+- Каждое требование ровно в одной фазе, дублей нет
+- Примечание: ранняя редакция указывала «45 total» — это была арифметическая ошибка счёта; фактически 46 distinct REQ-ID
+- Примечание: `lib/crypto.ts` (крипто-модуль) строится в Phase 1 (FND-04); фактическое шифрование `channels.credentials` (SEC-03) применяется и проверяется в Phase 6, где впервые сохраняются реальные токены
+- v1.x/v2 (BATCH/V1X/V2) — вне MVP-роадмапа; заходит после первых платящих, отдельным майлстоуном
 
 ---
 *Requirements defined: 2026-07-27*
-*Last updated: 2026-07-27 after initial definition*
+*Last updated: 2026-07-27 after ROADMAP creation (traceability remapped to Phases 1–7)*
