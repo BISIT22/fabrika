@@ -1,10 +1,18 @@
 ---
-gsd_state_version: '1.0'  # placeholder; syncStateFrontmatter overwrites on first state.* call
-status: planning
+gsd_state_version: 1.0
+milestone: v1.0
+milestone_name: milestone
+current_phase: 1
+current_phase_name: Каркас, хостинг (152-ФЗ
+status: executing
+stopped_at: ROADMAP.md и STATE.md созданы; REQUIREMENTS.md traceability обновлена под финальную нумерацию фаз
+last_updated: "2026-07-27T14:20:44.130Z"
+last_activity: 2026-07-27
+last_activity_desc: Роадмап создан, 46 требований (FND-01..BILL-06) размаплены на 7 фаз, 100% покрытие
 progress:
-  total_phases: 7
+  total_phases: 1
   completed_phases: 0
-  total_plans: 0
+  total_plans: 4
   completed_plans: 0
   percent: 0
 ---
@@ -22,7 +30,7 @@ See: .planning/PROJECT.md (updated 2026-07-27)
 
 Phase: 1 of 7 (Каркас, хостинг (152-ФЗ) и крипто-фундамент)
 Plan: 0 of TBD in current phase
-Status: Ready to plan
+Status: Ready to execute
 Last activity: 2026-07-27 — Роадмап создан, 46 требований (FND-01..BILL-06) размаплены на 7 фаз, 100% покрытие
 
 Progress: [░░░░░░░░░░] 0%
@@ -30,6 +38,7 @@ Progress: [░░░░░░░░░░] 0%
 ## Performance Metrics
 
 **Velocity:**
+
 - Total plans completed: 0
 - Average duration: — min
 - Total execution time: 0.0 hours
@@ -41,6 +50,7 @@ Progress: [░░░░░░░░░░] 0%
 | - | - | - | - |
 
 **Recent Trend:**
+
 - Last 5 plans: —
 - Trend: —
 
